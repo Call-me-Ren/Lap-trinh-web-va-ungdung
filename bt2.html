@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8">
+    <title>Phiếu đăng ký</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #fff;
+        }
+        .header {
+            width: 700px;
+            margin: 0 auto;
+            margin-top: 10px;
+            height: 70px;
+            position: relative;
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+        }
+        .logo-left-bg {
+            position: relative;
+            width: 250px;
+            height: 70px;
+            background: url('Images/logo_bg.gif') no-repeat left top;
+            display: flex;
+            align-items: center;
+        }
+        .logo-left-bg img {
+            height: 60px;
+            margin-left: 10px;
+            z-index: 1;
+        }
+        .logo-right {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-right: 10px;
+        }
+        .logo-right img {
+            height: 60px;
+        }
+        .line {
+            width: 700px;
+            margin: 0 auto;
+            border-top: 3px solid #e60000;
+            margin-bottom: 20px;
+        }
+        .container {
+            width: 700px;
+            margin: 0 auto;
+        }
+        h1 {
+            text-align: center;
+            font-size: 2em;
+            margin-bottom: 20px;
+            font-weight: bold;
+        }
+        form {
+            width: 600px;
+            margin: 0 auto;
+        }
+        table {
+            width: 100%;
+            font-size: 16px;
+        }
+        td {
+            padding: 6px 4px;
+            vertical-align: middle;
+        }
+        input[type="text"], input[type="email"], input[type="number"], select, textarea {
+            width: 320px;
+            padding: 3px;
+            font-size: 15px;
+            border: 1px solid #bfc9d1;
+            border-radius: 2px;
+        }
+        input[type="text"].diachi {
+            width: 420px;
+        }
+        textarea {
+            height: 70px;
+            resize: none;
+        }
+        /* Sửa phần gửi hình giống mẫu */
+        .guihinhtable {
+            display: flex;
+            align-items: center;
+        }
+        .guihinhtable input[type="text"] {
+            width: 220px;
+            margin-right: 4px;
+            border: 1px solid #bfc9d1;
+            border-radius: 2px;
+            padding: 3px;
+            font-size: 15px;
+            background: #fff;
+        }
+        .guihinhtable input[type="file"] {
+            width: 120px;
+            margin: 0;
+            padding: 0;
+        }
+        .btns {
+            text-align: center;
+            padding-top: 10px;
+        }
+        input[type="submit"], input[type="reset"] {
+            width: 120px;
+            padding: 5px 0;
+            font-size: 16px;
+            margin: 0 10px;
+        }
+        .note {
+            color: #0033cc;
+            font-size: 13px;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="logo-left-bg">
+            <img src="Images/lachong.gif" alt="Lac Hong">
+        </div>
+        <div class="logo-right">
+            <img src="Images/Flash.gif" alt="Flash">
+            <img src="Images/dreamweaver.gif" alt="Dreamweaver">
+            <img src="Images/adobe.gif" alt="Adobe">
+        </div>
+    </div>
+    <div class="line"></div>
+    <div class="container">
+        <h1>PHIẾU ĐĂNG KÝ</h1>
+        <form>
+            <table>
+                <tr>
+                    <td>Họ và tên :</td>
+                    <td><input type="text" name="hoten"> <span class="note">(*)</span></td>
+                </tr>
+                <tr>
+                    <td>Địa chỉ :</td>
+                    <td><input type="text" name="diachi" class="diachi"></td>
+                </tr>
+                <tr>
+                    <td>Email :</td>
+                    <td><input type="email" name="email"> <span class="note">(*)</span></td>
+                </tr>
+                <tr>
+                    <td>Giới tính :</td>
+                    <td>
+                        <input type="radio" name="gioitinh" value="Nam"> Nam
+                        <input type="radio" name="gioitinh" value="Nữ"> Nữ
+                    </td>
+                </tr>
+                <tr>
+                    <td>Tuổi :</td>
+                    <td>
+                        <input type="number" name="tuoi" style="width: 60px;"> <span class="note">(*)</span>
+                    </td>
+                </tr>
+                <tr>
+                    <td valign="top">Sở thích :</td>
+                    <td>
+                        <input type="checkbox" name="sothich" value="thethao"> Thể thao<br>
+                        <input type="checkbox" name="sothich" value="vanhoc"> Văn học<br>
+                        <input type="checkbox" name="sothich" value="cntt"> Công nghệ thông tin<br>
+                        <input type="checkbox" name="sothich" value="lichsu"> Lịch sử<br>
+                        <input type="checkbox" name="sothich" value="game"> Game
+                    </td>
+                </tr>
+                <tr>
+                    <td>Chuyên ngành:</td>
+                    <td>
+                        <select name="chuyennganh">
+                            <option>Công nghệ Web</option>
+                            <option>Khoa học máy tính</option>
+                            <option>Kỹ thuật phần mềm</option>
+                            <option>Hệ thống thông tin</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Gửi hình:</td>
+                    <td>
+                        <div class="guihinhtable">
+                            <input type="text" disabled>
+                            <input type="file" name="hinh">
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Yêu cầu:</td>
+                    <td>
+                        <textarea name="yeucau"></textarea>
+                    </td>
+                </tr>
+            </table>
+            <div class="btns">
+                <input type="submit" value="Gửi thông tin">
+                <input type="reset" value="Nhập lại">
+            </div>
+        </form>
+    </div>
+</body>
+</html>
